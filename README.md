@@ -10,7 +10,7 @@ I build open-source tools and Claude Code skills that turn a short prompt into a
 
 ### [motion-animation-studio](https://github.com/saurabhsingh737501/motion-animation-studio)
 
-Make 2D motion graphics and explainer videos from code. It includes a scene renderer, motion helpers and two Claude Code skills, and is tested on Linux, Windows and macOS.
+Make 2D motion graphics and explainer videos from code. It includes a scene renderer, motion helpers and two Claude Code skills, and is tested on Linux and Windows.
 
 <a href="https://github.com/saurabhsingh737501/motion-animation-studio"><img src="https://raw.githubusercontent.com/saurabhsingh737501/motion-animation-studio/main/docs/preview.png" width="480" alt="A frame from the Big Ideas Start Small sample animation"></a>
 
